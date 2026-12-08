@@ -9,6 +9,7 @@ I'm passionate about using data to solve problems, uncover insights, and support
 
 I'm currently developing my skills through a Data Science and Analytics incubator programme, building practical projects and strengthening my analytical thinking.
 
+This is a  practical portfolio showcasing my Data Science and Analytics learning journey through hands-on projects in Excel, SQL, Python, and Power BI. Focused on data cleaning, analysis, visualization, and generating actionable business insights.
 ## 🛠️ Tools & Technologies
 
 - Microsoft Excel
